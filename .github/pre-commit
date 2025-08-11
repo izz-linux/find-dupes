@@ -1,0 +1,5 @@
+#!/bin/sh
+# Pre-commit hook to update README.md before committing
+python update_readme.py
+cd ..
+git add README.md
