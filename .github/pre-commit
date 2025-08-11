@@ -1,0 +1,6 @@
+#!/bin/sh
+# Pre-commit hook to update README.md before committing
+cd find-dupes || exit 1
+python update_readme.py
+cd ..
+git add find-dupes/README.md
